@@ -45,12 +45,17 @@ export default {
       type: 'text'
     },
     {
-      name: 'image',
-      title: 'Product Image',
-      type: 'image',
-      options: {
-        hotspot: true
-      }
+      name: 'images',
+      title: 'Images',
+      type: 'array',
+      of: [
+        {
+          type: 'image',
+          options: {
+            hotspot: true,
+          },
+        },
+      ],
     },
     {
       name: 'inStock',
