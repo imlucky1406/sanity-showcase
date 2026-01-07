@@ -12,16 +12,10 @@ export default {
     {
       name: 'category',
       title: 'Category',
-      type: 'string',
+      type: 'reference',
+      to: [{ type: 'category' }],
       options: {
-        list: [
-          'Footwear',
-          'Clothes',
-          'Bags',
-          'Watches',
-          'Sun Glasses',
-          'Perfumes'
-        ]
+        disableNew: true,
       },
     },
     {

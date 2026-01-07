@@ -1,2 +1,9 @@
+import category from "./category"
 import product from "./product"
-export const schemaTypes = [product]
+import theme from "./theme"
+
+export const schemaTypes = [
+    product,
+    theme,
+    category,
+]
